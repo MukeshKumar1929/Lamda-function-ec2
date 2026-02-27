@@ -29,3 +29,5 @@ response = client.run_instances(
      MaxCount=2,
 )
 print(f"Launched instance: {instances[0].id}")
+print("verify new codes from offshore")
+
